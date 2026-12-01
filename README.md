@@ -11,11 +11,22 @@ Code/               # the codebase
 
 ---
 
-##  To Cite
+## To Cite
 
-### Coming Soon
-```bash
-bibtex will be added here
-once it appears on AAAI library
+If you use this code or dataset, please cite our AAAI 2026 paper:
+
+```bibtex
+@inproceedings{firoze2026building,
+  title     = {Building Instance Segmentation for Dense Urban Settlements},
+  author    = {Firoze, Adnan and Yeh, Raymond A. and Aliaga, Daniel},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  volume    = {40},
+  number    = {45},
+  pages     = {38460--38468},
+  year      = {2026},
+  month     = {Mar.},
+  doi       = {10.1609/aaai.v40i45.41187},
+  url       = {https://ojs.aaai.org/index.php/AAAI/article/view/41187}
+}
 ```
 ---
