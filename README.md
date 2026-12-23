@@ -13,7 +13,7 @@ Code/               # the codebase
 
 ## To Cite
 
-If you use this code or dataset, please cite our AAAI 2026 paper:
+If you use this codebase or dataset, please cite our AAAI 2026 paper:
 
 ```bibtex
 @inproceedings{firoze2026building,
