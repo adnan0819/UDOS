@@ -1,7 +1,7 @@
 
 # UDOS: Building Instance Segmentation for Dense Urban Settlements (Code for AAAI 2026)
 
-This repository implements our paper titled **Building Instance Segmentation for Dense Urban Settlements ** 
+This repository implements our paper: Building Instance Segmentation for Dense Urban Settlements 
 ---
 
 ## Codebase Structure
