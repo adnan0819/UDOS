@@ -1,0 +1,14 @@
+model:
+  hidden_dim: 128          # Hidden units in GINEConv and FC layers
+  num_gine_layers: 2       # Number of GINEConv layers
+  use_aux_patch: false     # Set to true if using auxiliary image patches
+
+train:
+  epochs: 100              # Number of training epochs
+  lr: 0.0001               # Learning rate
+  batch_size: 1            # One graph per batch (due to varying node sizes)
+
+graph:
+  radius: 80               # Distance threshold for connecting nodes (in pixels or meters)
+  overlap_tol: 0.1         # Overlap threshold to flag buildings as redundant
+  patch_size: 27           # Size of image patch if using auxiliary features

@@ -1,0 +1,9 @@
+torch>=2.0
+torchvision
+torch-geometric
+segment-anything
+opencv-python
+scikit-image
+tqdm
+pyyaml
+shapely
